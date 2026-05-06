@@ -15,7 +15,9 @@
 ## 설치
 
 ```bash
-pip install -r requirements.txt
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
 ```
 
 ## 실행
